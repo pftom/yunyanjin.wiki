@@ -4,15 +4,45 @@
 
 ```json
 {
-    "id": 1,
-    "name": "乌骨鸡",
-    "photo": [ null, null, null ],
-    "description": "没有最丑，只有更丑",
-    "kind": [ 300, 200, 100 ],
-    "price": [ 6, 66, 666 ],
-    "remain": [ 6, 66, 666 ],
-    "salesCount": 666,
-    "commentsCount": 2333
+    "count": 66,
+    "next": "http://hostname.com/home/?page=2",
+    "previous": null,
+    "results": [
+        {
+            "id": 1,
+            "name": "乌骨鸡",
+            "photo": [ null, null, null ],
+            "description": "没有最丑，只有更丑",
+            "kind": [ 300, 200, 100 ],
+            "price": [ 6, 66, 666 ],
+            "remain": [ 6, 66, 666 ],
+            "salesCount": 666,
+            "commentsCount": 2333
+        },
+        {
+            "id": 1,
+            "name": "乌骨鸡",
+            "photo": [ null, null, null ],
+            "description": "没有最丑，只有更丑",
+            "kind": [ 300, 200, 100 ],
+            "price": [ 6, 66, 666 ],
+            "remain": [ 6, 66, 666 ],
+            "salesCount": 666,
+            "commentsCount": 2333
+        },
+        ...
+        {
+            "id": 1,
+            "name": "乌骨鸡",
+            "photo": [ null, null, null ],
+            "description": "没有最丑，只有更丑",
+            "kind": [ 300, 200, 100 ],
+            "price": [ 6, 66, 666 ],
+            "remain": [ 6, 66, 666 ],
+            "salesCount": 666,
+            "commentsCount": 2333
+        }
+    ]
 }
 ```
 

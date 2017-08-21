@@ -16,12 +16,12 @@
 }
 ```
 
-- `id`: 商品唯一标志
-- `name`: 商品名称
-- `photo`: 商品图片集
-- `description`: 商品描述
-- `kind`: 商品规格集
-- `price`: 商品规格对应的价格
-- `remain`: 商品规格对应库存
-- `salesCount`: 商品累计销售量
-- `commentsCount`: 商品累计评价量
+- `id`： 商品唯一标志
+- `name`： 商品名称
+- `photo`： 商品图片集
+- `description`： 商品描述
+- `kind`： 商品规格集
+- `price`： 商品规格对应的价格
+- `remain`： 商品规格对应库存
+- `salesCount`： 商品累计销售量
+- `commentsCount`： 商品累计评价量

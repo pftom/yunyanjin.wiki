@@ -1,4 +1,4 @@
-## `GET` /shop/
+## `GET` /shop/products/
 
 获取全部商品列表
 

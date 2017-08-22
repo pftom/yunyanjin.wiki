@@ -20,7 +20,7 @@
 ```json
 {
     "count": 66,
-    "next": "http://hostname.com/home/?page=2",
+    "next": "http://hostname.com/home/?tab=nature-material&page=2",
     "previous": null,
     "results": [
         {

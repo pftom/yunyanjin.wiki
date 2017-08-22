@@ -122,3 +122,13 @@
   - `food_kind`: 食品种类
   - `burden_sheet`: 配料表
   - `store_method`: 储藏方法
+
+
+
+## `DELETE` /shop/products/{product_id}/
+
+删除单个商品。
+
+### Example output *(Status 204 NO CONTENT)*
+
+表明此商品被删除。

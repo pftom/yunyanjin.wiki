@@ -48,7 +48,8 @@
             "remain": [ 6, 66, 666 ],
             "specification": "克",
             "salesCount": 666,
-            "commentsCount": 2333
+            "commentsCount": 2333,
+            "tab": "nature-material"
         }
     ]
 }

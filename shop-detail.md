@@ -106,7 +106,7 @@
 - `salesCount`： 商品累计销售量
 - `commentsCount`： 商品累计评价量
 - `detail`: 商品详情
-> 
+ 
   - `product_serial_num`: 生产许可证编号
   - `product_standard_num`: 产品标准号
   - `factory_name`: 厂名

@@ -6,7 +6,7 @@
 
 ```json
 {
-    "count": 66,
+    "count": 6,
     "next": "http://hostname.com/home/?page=2",
     "previous": null,
     "results": [
@@ -98,7 +98,7 @@
     ]
 }
 ```
-- `count`: 一共有多少个数据
+- `count`: 本次查询结果数据的数量
 - `next`: 访问下一页的数据，用于分页
 - `previous`: 访问上一页的数据
 - `id`： 商品唯一标志

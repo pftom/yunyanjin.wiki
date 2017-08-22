@@ -53,3 +53,5 @@
     ]
 }
 ```
+
+各字段具体含义 [product-detail](https://github.com/powerformer/yunyanjin/wiki/shop-detail)

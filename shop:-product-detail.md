@@ -1,4 +1,4 @@
-## `GET` /products/{product_id}/
+## `GET` /shop/products/{product_id}/
 
 获取单一商品
 

@@ -66,7 +66,7 @@
             "remain": [ 6, 66, 666 ],
             "specification": "克",
             "salesCount": 666,
-            "commentsCount": 2333
+            "commentsCount": 2333,
             "tab": "nature-material"
         }
     ]
@@ -74,4 +74,5 @@
 ```
 
 各字段具体含义 [product-detail](https://github.com/powerformer/yunyanjin/wiki/shop-detail)
+
 `tab`字段具体含义见 [tab-detail](https://github.com/powerformer/yunyanjin/wiki/shop:-products-list)

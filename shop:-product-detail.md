@@ -136,3 +136,5 @@
 ### Example output *(Status 204 NO CONTENT)*
 
 表明此商品被删除。
+
+`tab`字段具体含义见 [tab-detail](https://github.com/powerformer/yunyanjin/wiki/shop:-products-list)

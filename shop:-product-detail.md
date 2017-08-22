@@ -35,7 +35,8 @@
             "remain": [ 6, 66, 666 ],
             "specification": "克",
             "salesCount": 666,
-            "commentsCount": 2333
+            "commentsCount": 2333,
+            "tab": "nature-material"
         },
         {
             "id": 1,
@@ -62,7 +63,8 @@
             "remain": [ 6, 66, 666 ],
             "specification": "克",
             "salesCount": 666,
-            "commentsCount": 2333
+            "commentsCount": 2333,
+            "tab": "nature-material"
         },
         ...
         {
@@ -90,7 +92,8 @@
             "remain": [ 6, 66, 666 ],
             "specification": "克",
             "salesCount": 666,
-            "commentsCount": 2333
+            "commentsCount": 2333,
+            "tab": "nature-material"
         }
     ]
 }
@@ -107,6 +110,7 @@
 - `remain`： 商品规格对应库存
 - `salesCount`： 商品累计销售量
 - `commentsCount`： 商品累计评价量
+- `tab`: 代表这个商品属于哪一类
 - `detail`: 商品详情
  
   - `product_serial_num`: 生产许可证编号

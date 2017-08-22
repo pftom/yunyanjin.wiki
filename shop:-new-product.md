@@ -1,4 +1,4 @@
-## `POST` /products/{product_id}/new
+## `POST` /shop/products/{product_id}/new
 
 新增商品
 

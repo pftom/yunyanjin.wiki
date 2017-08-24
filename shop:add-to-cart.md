@@ -14,4 +14,4 @@
 - `item`：商品购买项目的 `id`；
 - `quantity`：项目的数目。
 
-## Example output *(Status 201 CREATED)*
+### Example output *(Status 201 CREATED)*

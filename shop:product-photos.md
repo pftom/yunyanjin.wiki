@@ -8,11 +8,11 @@
 [
     {
         "image": "http://localhost:8000/media/products/picture-1.jpg",
-        "product": 1
+        "id": 1
     },
     {
         "image": "http://localhost:8000/media/products/picture-2.jpg",
-        "product": 1
+        "id": 2
     }
 ]
 ```

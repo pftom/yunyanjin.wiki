@@ -2,7 +2,7 @@
 
 - [product-detail](https://github.com/powerformer/yunyanjin/wiki/shop:product-detail)
 - [product-photos](https://github.com/powerformer/yunyanjin/wiki/shop:product-photos)
-- [product-items]((https://github.com/powerformer/yunyanjin/wiki/shop:product-items)
+- [product-items](https://github.com/powerformer/yunyanjin/wiki/shop:product-items)
 - [add-to-cart](https://github.com/powerformer/yunyanjin/wiki/shop:add-to-cart)
 
 ### cart 🛒 

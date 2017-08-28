@@ -1,5 +1,7 @@
 ## `POST` /orders/cancel
 
+取消订单。
+
 ### Example input
 
 ```json

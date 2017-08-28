@@ -18,3 +18,11 @@
 ```
 
 返回的是订单编号。
+
+### Example input *(Status 400 BAD REQUEST)*
+
+```json
+{
+    "error": "购物车为空，无法操作"
+}
+```

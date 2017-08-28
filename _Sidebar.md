@@ -10,6 +10,14 @@
 - [item-list](https://github.com/powerformer/yunyanjin/wiki/cart:item-list)
 - [item-detail](https://github.com/powerformer/yunyanjin/wiki/cart:item-detail)
 
+### [orders](https://github.com/powerformer/yunyanjin/wiki/orders)
+
+- [order-list](https://github.com/powerformer/yunyanjin/wiki/orders:order-list)
+- [new-order](https://github.com/powerformer/yunyanjin/wiki/orders:new-order)
+- [pay](https://github.com/powerformer/yunyanjin/wiki/orders:pay)
+- [cancel](https://github.com/powerformer/yunyanjin/wiki/orders:cancel)
+- [finish](https://github.com/powerformer/yunyanjin/wiki/orders:finish)
+
 ### [users](https://github.com/powerformer/yunyanjin/wiki/users) 👤 
 
 - [login](https://github.com/powerformer/yunyanjin/wiki/users:login)

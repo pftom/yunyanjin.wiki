@@ -1,5 +1,7 @@
 ## `POST` /orders/pay
 
+支付订单。
+
 ### Example input
 
 ```json

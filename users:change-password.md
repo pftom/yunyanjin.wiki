@@ -1,4 +1,4 @@
-## `POST` /users/change-password
+## `POST` /users/change-password/
 
 用户修改密码。
 

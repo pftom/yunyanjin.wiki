@@ -1,4 +1,4 @@
-## `GET` /cart/items/
+## `GET` /cart/entries/
 
 获取购物车内全部条目。
 
@@ -7,6 +7,7 @@
 ```json
 [
     {
+        "id": 1,
         "item": {
             "description": "公鸡",
             "id": 1,
@@ -18,6 +19,7 @@
         "quantity": 2
     },
     {
+        "id": 2,
         "item": {
             "description": "母鸡",
             "id": 2,
@@ -31,5 +33,6 @@
 ]
 ```
 
+- `id`：购物车条目的 `id`；
 - `item`：购买项目；
 - `quantity`：购买项目数量。

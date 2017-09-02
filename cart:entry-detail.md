@@ -1,4 +1,4 @@
-## `PUT` /cart/items/{item_id}/
+## `PUT` /cart/entries/{entry_id}/
 
 更新购物车单个条目。
 
@@ -20,7 +20,7 @@
 }
 ```
 
-## `DELETE` /cart/items/{item_id}/
+## `DELETE` /cart/entries/{entry_id}/
 
 删除购物车单个条目。
 

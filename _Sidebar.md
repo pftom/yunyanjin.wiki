@@ -7,8 +7,8 @@
 
 ### [cart](https://github.com/powerformer/yunyanjin/wiki/cart) 🛒 
 
-- [item-list](https://github.com/powerformer/yunyanjin/wiki/cart:item-list)
-- [item-detail](https://github.com/powerformer/yunyanjin/wiki/cart:item-detail)
+- [entry-list](https://github.com/powerformer/yunyanjin/wiki/cart:entry-list)
+- [entry-detail](https://github.com/powerformer/yunyanjin/wiki/cart:entry-detail)
 
 ### [orders](https://github.com/powerformer/yunyanjin/wiki/orders)
 
